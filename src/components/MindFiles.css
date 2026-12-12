@@ -1,0 +1,358 @@
+
+.mind-files-section {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  padding: 12px 7% 30px;
+  margin-top: 0;
+  position: relative;
+  z-index: 3;
+}
+
+.mind-files-wrap {
+  width: 100%;
+  max-width: 360px;
+  margin-right: 2%;
+  color: #F0EDF2;
+}
+
+/* Invitation */
+
+.mind-invitation {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 9px;
+}
+
+.mind-invitation p {
+  margin: 0;
+  color: #A3A2AD;
+  font-size: 12px;
+  font-style: italic;
+}
+
+.mind-invitation button {
+  padding: 8px 15px;
+  border: 1px solid rgba(187, 168, 239, 0.35);
+  border-radius: 20px;
+  background: rgba(23, 24, 32, 0.8);
+  color: #D5C5FF;
+  font-size: 11px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.mind-invitation button:hover {
+  background: rgba(187, 168, 239, 0.12);
+  border-color: #BBA8EF;
+}
+
+/* Game */
+
+.mind-dialogue {
+  padding: 15px 17px;
+  border: 1px solid rgba(187, 168, 239, 0.2);
+  border-radius: 11px;
+  background: rgba(23, 24, 32, 0.88);
+  animation: mindAppear 0.3s ease;
+}
+
+@keyframes mindAppear {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Header */
+
+.mind-header {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 8px;
+}
+
+.mind-header h3 {
+  display: none;
+}
+
+.mind-close {
+  border: none;
+  background: transparent;
+  color: #A3A2AD;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.mind-close:hover {
+  color: #FFFFFF;
+}
+
+/* Story and question */
+
+.mind-dialogue h2 {
+  display: none;
+}
+
+.mind-story {
+  margin: 0 0 12px;
+  color: #C4C1CC;
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+.mind-question {
+  margin: 0 0 10px;
+  color: #D5C5FF;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+/* Answer box */
+
+.mind-answer-form {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 10px;
+}
+
+.mind-answer-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid rgba(187, 168, 239, 0.25);
+  border-radius: 7px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.035);
+  color: #F0EDF2;
+  font-family: inherit;
+  font-size: 11px;
+  transition: 0.25s ease;
+}
+
+.mind-answer-input::placeholder {
+  color: #777581;
+}
+
+.mind-answer-input:focus {
+  border-color: #BBA8EF;
+  background: rgba(187, 168, 239, 0.06);
+}
+
+.mind-answer-input:disabled {
+  opacity: 0.6;
+}
+
+/* Submit */
+
+.mind-submit {
+  align-self: flex-end;
+  padding: 7px 15px;
+  border: 1px solid rgba(187, 168, 239, 0.4);
+  border-radius: 18px;
+  background: rgba(187, 168, 239, 0.1);
+  color: #D5C5FF;
+  font-size: 10px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.mind-submit:hover:not(:disabled) {
+  background: rgba(187, 168, 239, 0.2);
+}
+
+.mind-submit:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Question title */
+
+.mind-dialogue h2 {
+  display: block;
+  margin: 0 0 9px;
+  color: #D5C5FF;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+
+/* Submit */
+
+.mind-submit {
+  padding: 7px 15px;
+  border: 1px solid rgba(187, 168, 239, 0.4);
+  border-radius: 18px;
+  background: rgba(187, 168, 239, 0.1);
+  color: #D5C5FF;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.mind-submit:hover {
+  background: rgba(187, 168, 239, 0.2);
+}
+
+.mind-submit:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Feedback */
+
+.mind-wrong {
+  margin: 8px 0 0;
+  color: #D6A6C5;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+/* Remove bat and reveal character */
+
+.mind-bat-area,
+.mind-bat,
+.mind-bat-message {
+  display: none;
+}
+
+.mind-reveal {
+  margin-top: 10px;
+  padding-top: 9px;
+  border-top: 1px solid rgba(187, 168, 239, 0.15);
+}
+
+.mind-explanation {
+  margin: 0 0 7px;
+  color: #A3A2AD;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+/* Play another */
+
+.mind-again {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 5px;
+  padding: 4px 0;
+  border: none;
+  background: transparent;
+  color: #F0B1B8;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.mind-again:hover {
+  color: #777581;
+}
+
+/* Footnote */
+
+.mind-footnote {
+  margin: 9px 0 0;
+  color: #777581;
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .mind-files-section {
+    justify-content: center;
+    padding: 15px 20px 30px;
+  }
+
+  .mind-files-wrap {
+    max-width: 430px;
+    margin-right: 0;
+  }
+
+  .mind-invitation {
+    justify-content: center;
+  }
+}
+/* Correct answer revealed after two attempts */
+
+.mind-correct-answer {
+  color: #D5C5FF;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.6;
+  margin: 0 0 8px;
+}
+
+/* Wrong answer feedback with sad bat */
+
+.mind-wrong {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0 12px;
+  color: #D5C5FF;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.mind-sad-bat {
+  width: 84px;
+  height: 84px;
+  object-fit: contain;
+  flex-shrink: 0;
+  mix-blend-mode: lighten;
+  filter:
+    brightness(1.2)
+    contrast(1.12)
+    drop-shadow(0 0 4px rgba(210, 195, 255, 0.45));
+}
+
+.mind-wrong p {
+  margin: 0;
+}
+
+
+/* Correct answer - Psychopathic flying bat */
+
+.mind-correct-feedback {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 8px;
+}
+
+.mind-happy-bat {
+  width: 115px;
+  height: 85px;
+  object-fit: contain;
+  flex-shrink: 0;
+  mix-blend-mode: lighten;
+  filter:
+    brightness(1.15)
+    contrast(1.1)
+    drop-shadow(0 0 5px rgba(187, 168, 239, 0.65));
+  animation: batFly 2s ease-in-out infinite;
+}
+
+.mind-correct-feedback p {
+  margin: 0;
+  color: #D5C5FF;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+@keyframes batFly {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+}
