@@ -458,6 +458,10 @@
   background: linear-gradient(145deg, #34252F, #1D171F);
 }
 
+.carousel-card:nth-child(4) {
+background: linear-gradient(145deg, #34372B, #1C211B);
+}
+
 /* 3D POSITIONS */
 
 .carousel-card.active {
@@ -828,15 +832,6 @@
   .carousel-tools span {
     font-size: 10px;
     padding: 5px 9px;
-  }
-
-  /* GRAINTOGUT PROJECT */
-  .carousel-card:nth-child(4) {
-    background: linear-gradient(
-      145deg,
-      #34372B,
-      #1C211B
-    );
   }
   
 
