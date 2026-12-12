@@ -292,6 +292,12 @@ function App() {
             "It started with a simple curiosity of how does something as
             complex as life actually work?"
           </p>
+          <p className="story-quote">
+            "From Biotechnology to Bioinformatics, my journey gradually moved towards
+            understanding biological systems through computation. Exploration of diff areas 
+            led to neuroscience, where I was drawn to computational modelling, neural activity
+            and the science behind it."
+          </p>
         </div>
 
         <div className="mind-files-column">
