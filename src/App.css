@@ -924,6 +924,24 @@
 }
 
 /* =================================
+   GRAINTOGUT — GRAIN TO GROWTH ARTWORK
+================================= */
+
+.carousel-card:nth-child(4)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("/images/graintogut.png");
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: contain;
+  opacity: 0.9;
+  pointer-events: none;
+  z-index: 0;
+  border-radius: inherit;
+}
+
+/* =================================
    HACKATHONS SECTION
 ================================= */
 
