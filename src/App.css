@@ -900,6 +900,23 @@
   filter: drop-shadow(0 0 10px rgba(90, 160, 255, 0.18));
 }
 
+/* =================================
+   REFORM MOLECULAR ARTWORK
+================================= */
+
+.carousel-card:nth-child(3)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("/images/reform.png");
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: 85% auto;
+  opacity: 0.18;
+  pointer-events: none;
+  z-index: 0;
+  border-radius: inherit;
+}
 
 /* =================================
    HACKATHONS SECTION
