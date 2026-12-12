@@ -830,14 +830,15 @@
     padding: 5px 9px;
   }
 
-  /* 16S rRNA PROJECT */
+  /* GRAINTOGUT PROJECT */
   .carousel-card:nth-child(4) {
-    background: linear-gradient(145deg, #344558, #171F1D);
+    background: linear-gradient(
+      145deg,
+      #34372B,
+      #1C211B
+    );
   }
-  /* 16S rRNA PROJECT */
-  .carousel-card:nth-child(4) {
-    background: linear-gradient(145deg, #344558, #171F1D);
-  }
+  
 
   /* PD artwork on mobile */
 
