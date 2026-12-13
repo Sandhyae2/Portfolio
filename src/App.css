@@ -1267,3 +1267,53 @@
     transition: none;
   }
 }
+.closing-section {
+  text-align: center;
+  padding: 100px 20px 70px;
+}
+
+.closing-section h2 {
+  color: #BBA8EF;
+  letter-spacing: 3px;
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 22px;
+}
+
+.closing-signoff {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.closing-signoff p {
+  color: #A3A2AD;
+  margin: 0;
+}
+
+.closing-signoff a {
+  color: #BBA8EF;
+  display: flex;
+  align-items: center;
+  transition: color 0.2s ease;
+}
+
+.closing-signoff a:hover {
+  color: #FFFFFF;
+}
+
+@media (max-width: 600px) {
+  .closing-section h2 {
+    font-size: 17px;
+    letter-spacing: 2px;
+  }
+
+  .closing-signoff {
+    gap: 8px;
+  }
+
+  .closing-signoff p {
+    font-size: 13px;
+  }
+}
