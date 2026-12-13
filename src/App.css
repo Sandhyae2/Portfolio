@@ -1267,6 +1267,19 @@
     transition: none;
   }
 }
+
+/* LINE ABOVE CLOSING SECTION */
+
+.closing-section::before {
+  content: "";
+  display: block;
+  width: 85%;
+  max-width: 620px;
+  height: 1px;
+  background: rgba(187, 168, 239, 0.45);
+  margin: 0 auto 38px;
+}
+
 .closing-section {
   text-align: center;
   padding: 25px 20px 70px;
