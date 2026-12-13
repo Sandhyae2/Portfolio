@@ -149,7 +149,7 @@
 
 .where-it-began {
   width: 100%;
-  max-width: 560px; ##
+  max-width: 650px; ##
   padding-top: 8px; 
 }
 
@@ -185,7 +185,7 @@
   font-style: italic;
   line-height: 1.8;
   margin: 0 0 17px;
-  max-width: 500px; ##
+  max-width: none; ##
 }
 
 .story-description {
