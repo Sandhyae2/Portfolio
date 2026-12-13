@@ -735,7 +735,7 @@ function App() {
           >
             <Mail size={18} />
           </a>
-          <p>Stay curious. Keep exploring. Hope our paths cross!</p>
+          <p>Stay curious. Keep exploring..... Hope our paths cross!✨ </p>
         </div>
       </section>
     </main>
