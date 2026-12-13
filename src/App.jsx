@@ -688,7 +688,7 @@ function App() {
           <div className="skill-card">
             <h3>Transcriptomics</h3>
             <p>
-              · DESeq2 
+              · DESeq2 · ggplot2 · Plotly 
             </p>
               
           </div>
