@@ -165,7 +165,7 @@
 .story-eyebrow::before {
   content: "";
   display: block;
-  width: 800px;
+  width: 700px;
   height: 1px;
   background: #BBA8EF;
   opacity: 0.8;
