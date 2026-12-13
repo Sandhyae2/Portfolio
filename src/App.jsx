@@ -692,8 +692,7 @@ function App() {
             </p>
               
           </div>
-          </div>
-        
+        </div> 
       </section>
 
       {/* EDUCATION SECTION */}
