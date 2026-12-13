@@ -294,7 +294,7 @@ function App() {
           </p>
           <p className="story-quote">
             "From Biotechnology to Bioinformatics, my journey gradually moved towards
-            understanding biological systems through computation. Exploration of diff areas 
+            understanding biological systems through computation. Exploration of different areas 
             led to neuroscience, where I was drawn to computational modelling, neural activity
             and the science behind it."
           </p>
