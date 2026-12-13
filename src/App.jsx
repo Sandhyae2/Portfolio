@@ -676,14 +676,16 @@ function App() {
             <p>
               · Scikit-learn · MNE-Python
             </p>
+          </div>
             
-            <div className="skill-card">
+          <div className="skill-card">
             <h3>Web Applications</h3>
             <p>
               · Streamlit · Shiny
             </p>
+           </div>
 
-            <div className="skill-card">
+          <div className="skill-card">
             <h3>Transcriptomics</h3>
             <p>
               · DESeq2 
