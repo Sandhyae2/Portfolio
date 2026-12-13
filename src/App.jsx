@@ -651,38 +651,45 @@ function App() {
 
         <div className="skills-grid">
           <div className="skill-card">
-            <h3>Programming & Scientific Computing</h3>
+            <h3>Programming </h3>
             <p>
-              Python · MATLAB · R · NumPy · SciPy · Pandas · Matplotlib
+              · Python · MATLAB · R · C
             </p>
           </div>
 
           <div className="skill-card">
-            <h3>Computational Neuroscience</h3>
+            <h3>Libraries</h3>
             <p>
-              Neuronal Modelling · Electrophysiology · Neural Dynamics
-            </p>
-          </div>
-
-          <div className="skill-card">
-            <h3>Neural Data Analysis</h3>
-            <p>
-              EEG Signal Processing · MNE-Python · ERP Analysis · Signal Visualization
+              · NumPy · Pandas · Matplotlib · SciPy
             </p>
           </div>
 
           <div className="skill-card">
             <h3>Bioinformatics</h3>
             <p>
-              RNA-seq Analysis · 16S rRNA Analysis · Functional Enrichment · Pathway Analysis
+              · Cytoscape · AutoDock · PyMOL
             </p>
           </div>
 
           <div className="skill-card skill-card-wide">
-            <h3>Machine Learning & Applications</h3>
+            <h3>Machine Learning</h3>
             <p>
-              Scikit-learn · SVM · Streamlit · R Shiny
+              · Scikit-learn · MNE-Python
             </p>
+            
+            <div className="skill-card">
+            <h3>Web Applications</h3>
+            <p>
+              · Streamlit · Shiny
+            </p>
+
+            <div className="skill-card">
+            <h3>Transcriptomics</h3>
+            <p>
+              · DESeq2 
+            </p>
+              
+          </div>
           </div>
         </div>
       </section>
