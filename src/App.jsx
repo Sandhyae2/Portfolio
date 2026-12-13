@@ -6,6 +6,7 @@ import NeuralBrain from "./components/Neuralbrain";
 import MindFiles from "./components/MindFiles";
 
 import "./App.css";
+import { Mail } from "lucide-react";
 
 // PROJECT DATA
 const projects = [
@@ -721,6 +722,20 @@ function App() {
             <h3>BSc Biotechnology & Chemistry</h3>
             <h4>Mount Carmel College, Bengaluru</h4>
           </div>
+        </div>
+      </section>
+
+      {/* CLOSING SIGN-OFF */}
+      <section className="closing-section">
+        <h2>WELL, THAT'S A WRAP. OR IS IT?</h2>
+        <div className="closing-signoff">
+          <a
+            href="mailto:sandhyaelumalai76@gmail.com"
+            aria-label="Send me an email"
+          >
+            <Mail size={18} />
+          </a>
+          <p>Stay curious. Keep exploring. Hope our paths cross!</p>
         </div>
       </section>
     </main>
