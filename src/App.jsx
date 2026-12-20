@@ -251,7 +251,7 @@ function App() {
             </a>
 
             <a
-              href="/cv/sandhya_elumalai.pdf"
+              href="/CV/sandhya_elumalai.pdf"
               target="_blank"
               rel="noreferrer"
               aria-label="CV"
